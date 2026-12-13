@@ -1,0 +1,84 @@
+#### String programs
+
+1. Write a method that reverses a string in 3 different ways.
+- Input → "hello"
+- Output → "olleh"
+
+2. Check if a string is palindrome or not.
+- Input → madam
+- Output → true
+
+3. Check if two strings are anagrams.
+- Solve with sorting, frequency array or HashMap.
+- Compare the complexity.
+
+4. Count vowels, consonants, digits and special characters.
+- Input → "Hello World 123 @#"
+- Vowels → 3
+- Consonants → 7
+- Digits → 3
+- Special characters → 2
+
+5. Count the frequency of each character.
+- Input → programming
+- Output:
+  - p = 1
+  - r = 2
+  - o = 1
+  - g = 2
+  - a = 1
+  - m = 2
+  - i = 1
+  - n = 1
+
+6. Find the duplicate characters in a string.
+- Input → "programming"
+- Output → r, g, m
+
+7. Find the first non-repeating character.
+- swiss → w
+- aabb → None (return -1, null)
+
+8. Find the first repeating character.
+- programming → r
+
+9. Reverse each word in a sentence, keeping word order.
+- I love java → I evol avaj
+
+10. Reverse the order of words in a sentence.
+- I love java → java love I
+
+11. Remove duplicate characters from a string.
+- programming → progamin
+
+12. Remove all white spaces from a string.
+
+Input → "a b c"
+Output → "abc"
+
+13. Check if one string is a rotation of another.
+
+Input → "ABCD"
+Output → CDAB
+
+14. Count the words in a sentence.
+
+Input → "java is fun"
+Output → 3
+
+15. Count the occurrences of a given word in a sentence.
+
+Input → "Java is fun & java is easy"
+Word → java → 2
+
+16. Find longest word in a sentence.
+
+Input → I love programming in java
+Output → programming
+
+17. Find the maximum occurring character.
+
+Input → programming
+Output → g
+
+18. Print the duplicate words in a sentence.
