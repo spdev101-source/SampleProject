@@ -1,26 +1,47 @@
 # Number Programs
 
 1. Program to perform multiplication table of any number.
+
 2. Program to perform 1 to 10 table.
+
 3. Program to find maximum/minimum among two numbers.
+
 4. Program to find maximum/minimum among three numbers.
-5. Program to check given number is divisible by 3 or not.
-6. Program to check given number is an even or odd.
-7. Program to check a given number is positive or negative.
+
+5. Program to check given number is divisible by 3 or not / 5 / 11.
+
+6. Program to check given number is even or odd.
+
+7. Program to check a given number is positive or negative number.
+
 8. Program to check a leap year or not.
+
 9. Program to check given input is digit or not.
+
 10. Program to check given input is alphabet or not.
+
 11. Program to check a character is a vowel or consonant.
+
 12. Program to check a character is uppercase or lowercase.
+
 13. Program to check the last digit of a number is divisible by 3 or not.
-14. Program to print all even numbers between 1 to 100.
-15. Program to print all odd numbers between 1 to 100.
-16. Program to print sum of all even numbers (1 to 100).
-17. Program to print sum of all odd numbers (1 to 100).
+
+14. Program to print all even numbers between 1 to 100 (Nth).
+
+15. Program to print all odd numbers between 1 to 100 (Nth).
+
+16. Program to print sum of all even numbers.
+
+17. Program to print sum of all odd numbers (1 to N).
+
 18. Program to count the digits of a given number.
+
 19. Program to print the sum of digits of a given number.
+
 20. Swap two numbers (with and without third variable).
+
 21. Find factorial of a number using loop and recursion.
+
 22. Program to print the Fibonacci series (loop and recursion).
 
 23. Program to check given number is prime or not.
@@ -29,7 +50,7 @@
 
 25. Program to print sum of prime numbers (1 to 100).
 
-26. Program to check it is prime or not without using break or by using break.
+26. Program to check whether a number is prime or not (without using break or by using break).
 
 27. Program to check given number is Armstrong or not.
 
@@ -37,7 +58,7 @@
 
 29. Program to find reverse number.
 
-30. Program to print palindrome 10 or not (1 to N).
+30. Program to check palindrome number is or not (1 to N).
 
 31. Program to print the Neon number.
 
@@ -45,6 +66,8 @@
 
 33. Print all factorial numbers.
 
-34. Convert decimal to binary & binary to decimal.
+34. Convert decimal to binary and binary to decimal.
 
-35. Print the sum of the first n natural numbers.
+35. Print the sum of the first N natural numbers.
+
+19. Program to print the sum of digits of a given number.
