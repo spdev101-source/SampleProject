@@ -1,0 +1,42 @@
+# Collection Program
+1. Count the frequency of words using HashMap.
+
+2. Find the first repeating element using HashMap.
+
+3. Remove duplicates from a list using HashSet.
+
+4. Sort the HashMap by using key and by value.
+
+5. Iterate over a map in different ways.
+
+6. Sort a list of employees using Comparator & Comparable.
+
+7. Find the highest paid employee in each department using Collections.
+
+# Java 8 Stream Programs
+
+1. Find the even numbers from a list.
+
+2. Find the sum, average, max and min of a list using Stream.
+
+3. Find the second highest number of salary using Streams.
+
+4. Find the highest paid employee.
+
+5. Group employees by department.
+
+6. Count employees in each department.
+
+7. Sort employees by salary (asc & desc) then by name.
+
+8. Remove duplicates from a list using Streams.
+
+9. Find the frequency of characters or words using Streams.
+
+10. Find the first non-repeating character using Streams.
+
+11. Convert a list to a map.
+
+12. Flatten a list of lists using flatMap.
+
+13. Find duplicate element using Streams.
