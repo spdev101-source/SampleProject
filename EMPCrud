@@ -1,0 +1,63 @@
+What the interviewer says
+
+"Build an Employee management program. You should be able to add, view, update and delete employees."
+
+What you do first: think before you code
+
+Ask yourself two things:
+
+What is the thing? An Employee. So we need an Employee class.
+What details does it have? id, name, department, salary.
+
+That's all for Step 1. We are only making the Employee class today.
+
+Write this code
+
+Create a file called Main.java and type:
+
+class Employee {
+    private int id;
+    private String name;
+    private String department;
+    private double salary;
+
+    // Constructor: runs when we create an Employee
+    public Employee(int id, String name, String department, double salary) {
+        this.id = id;
+        this.name = name;
+        this.department = department;
+        this.salary = salary;
+    }
+
+    // Getters: let other classes read the values
+    public int getId() { return id; }
+    public String getName() { return name; }
+    public String getDepartment() { return department; }
+    public double getSalary() { return salary; }
+
+    // toString: decides how the object looks when printed
+    @Override
+    public String toString() {
+        return "Employee{id=" + id + ", name=" + name
+             + ", dept=" + department + ", salary=" + salary + "}";
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        Employee e1 = new Employee(1, "Mansi", "IT", 50000);
+        System.out.println(e1);
+    }
+}
+
+Expected output
+Employee{id=1, name=Mansi, dept=IT, salary=50000.0}
+Why we wrote it this way (this is what you say aloud)
+private fields: the data is hidden, so nobody can change it directly. This is encapsulation.
+Constructor: it gives every new employee its details the moment it is created.
+Getters: a safe way for other classes to read the private data.
+toString(): without it, printing an object shows something like Employee@1b6d3586, which is useless.
+Your task
+Type the code and run it.
+Create a second employee, Riya, in HR with salary 40000, and print it too.
+Remove toString() and run again. See what gets printed. That is how you remember why it is there.
