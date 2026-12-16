@@ -61,3 +61,89 @@ Your task
 Type the code and run it.
 Create a second employee, Riya, in HR with salary 40000, and print it too.
 Remove toString() and run again. See what gets printed. That is how you remember why it is there.
+
+Step 2: Store many employees in a Map
+
+Your Step 1 code is correct. Now one employee isn't enough, so we need a place to keep many. That job goes in a new class called EmployeeService, which will hold all the logic later.
+
+What the interviewer would ask here
+
+"Which collection would you use to store employees, and why?"
+
+Answer: a Map with the id as the key. Looking up by id takes O(1) time. With a List you'd loop through every employee to find one, which is O(n).
+
+What we do in this step
+Create the EmployeeService class.
+Inside it, make a LinkedHashMap with the id as the key and the Employee as the value.
+Write three methods: add, getById and getAll.
+Write this code
+
+Keep your Employee class exactly as it is. Add this new class in the same file, above public class Main:
+
+java
+import java.util.*;
+
+class EmployeeService {
+    private Map<Integer, Employee> employees = new LinkedHashMap<>();
+
+    public void add(Employee e) {
+        employees.put(e.getId(), e);
+    }
+
+    public Employee getById(int id) {
+        return employees.get(id);
+    }
+
+    public List<Employee> getAll() {
+        return new ArrayList<>(employees.values());
+    }
+}
+
+The import java.util.*; line goes at the very top of the file.
+
+Now replace your main method with this:
+
+java
+public static void main(String[] args) {
+    EmployeeService service = new EmployeeService();
+
+    service.add(new Employee(1, "Mansi", "IT", 50000));
+    service.add(new Employee(2, "Riya", "HR", 40000));
+    service.add(new Employee(3, "Aarav", "IT", 65000));
+
+    System.out.println("--- All employees ---");
+    for (Employee e : service.getAll()) {
+        System.out.println(e);
+    }
+
+    System.out.println("--- Employee with id 2 ---");
+    System.out.println(service.getById(2));
+
+    System.out.println("--- Employee with id 99 ---");
+    System.out.println(service.getById(99));
+}
+Expected output
+--- All employees ---
+Employee{id=1, name=Mansi, dept=IT, salary=50000.0}
+Employee{id=2, name=Riya, dept=HR, salary=40000.0}
+Employee{id=3, name=Aarav, dept=IT, salary=65000.0}
+--- Employee with id 2 ---
+Employee{id=2, name=Riya, dept=HR, salary=40000.0}
+--- Employee with id 99 ---
+null
+Why we wrote it this way (say this aloud)
+Map<Integer, Employee>: the id is the key and the employee is the value. get(id) finds it directly.
+LinkedHashMap: it behaves like HashMap but remembers the order you added things, so the output prints in order. A plain HashMap gives no order guarantee.
+private map: nobody outside the class can touch it directly. They must use our methods.
+getAll() returns a new ArrayList: this is a copy. If we returned the map's own values, outside code could change our data.
+A separate EmployeeService class: the Employee class only holds data, and the service holds the logic. Spring Boot projects use the same split later.
+One problem to notice
+
+getById(99) printed null. That's bad, because code that uses the result would crash with a NullPointerException. We'll fix it properly in a later step with a custom exception. For now, just notice it.
+
+Your task
+Type the code and run it. Match the output.
+Add a fourth employee, Neha, in Finance with salary 65000, and print all again.
+Add the same id 1 again with a different name, and print all. What happens? Why does put do that? (Think about how a Map treats a key that already exists.)
+
+Tell me "done" along with your answer to task 3, or paste any error. Then we'll do Step 3: update and delete, and fix that duplicate-id problem.
